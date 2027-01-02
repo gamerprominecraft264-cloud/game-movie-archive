@@ -3,7 +3,7 @@
         "id": 1,
         "title": "Beholder",
         "category": "game",
-        "status": "pending",
+        "status": "in_progress",
         "release_year": 2016,
         "parent_title": ""
     },
@@ -11,8 +11,112 @@
         "id": 2,
         "title": "Iron Man",
         "category": "movie",
+        "status": "in_progress",
+        "release_year": 2008,
+        "parent_title": "Marvel Cinematic Universe"
+    },
+    {
+        "id": 3,
+        "title": "Beholder 2",
+        "category": "game",
+        "status": "pending",
+        "release_year": 2018,
+        "parent_title": ""
+    },
+    {
+        "id": 4,
+        "title": "Beholder 3",
+        "category": "game",
+        "status": "pending",
+        "release_year": 2022,
+        "parent_title": ""
+    },
+    {
+        "id": 5,
+        "title": "Papers, Please",
+        "category": "game",
+        "status": "pending",
+        "release_year": 2013,
+        "parent_title": ""
+    },
+    {
+        "id": 6,
+        "title": "This War of Mine",
+        "category": "game",
+        "status": "pending",
+        "release_year": 2014,
+        "parent_title": ""
+    },
+    {
+        "id": 7,
+        "title": "Frostpunk",
+        "category": "game",
+        "status": "pending",
+        "release_year": 2018,
+        "parent_title": ""
+    },
+    {
+        "id": 8,
+        "title": "The Incredible Hulk",
+        "category": "movie",
         "status": "pending",
         "release_year": 2008,
+        "parent_title": "Marvel Cinematic Universe"
+    },
+    {
+        "id": 9,
+        "title": "Iron Man 2",
+        "category": "movie",
+        "status": "pending",
+        "release_year": 2010,
+        "parent_title": "Marvel Cinematic Universe"
+    },
+    {
+        "id": 10,
+        "title": "Thor",
+        "category": "movie",
+        "status": "pending",
+        "release_year": 2011,
+        "parent_title": "Marvel Cinematic Universe"
+    },
+    {
+        "id": 11,
+        "title": "Captain America: The First Avenger",
+        "category": "movie",
+        "status": "pending",
+        "release_year": 2011,
+        "parent_title": "Marvel Cinematic Universe"
+    },
+    {
+        "id": 12,
+        "title": "The Avengers",
+        "category": "movie",
+        "status": "pending",
+        "release_year": 2012,
+        "parent_title": "Marvel Cinematic Universe"
+    },
+    {
+        "id": 13,
+        "title": "Iron Man 3",
+        "category": "movie",
+        "status": "pending",
+        "release_year": 2013,
+        "parent_title": "Marvel Cinematic Universe"
+    },
+    {
+        "id": 14,
+        "title": "Thor: The Dark World",
+        "category": "movie",
+        "status": "pending",
+        "release_year": 2013,
+        "parent_title": "Marvel Cinematic Universe"
+    },
+    {
+        "id": 15,
+        "title": "Captain America: The Winter Soldier",
+        "category": "movie",
+        "status": "pending",
+        "release_year": 2014,
         "parent_title": "Marvel Cinematic Universe"
     }
 ]
